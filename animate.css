@@ -1,0 +1,73 @@
+.brgr.show span:first-child{
+    transform:  rotate(45deg)
+    translateX(35%);
+}
+.brgr.show span:nth-child(2){
+    opacity: 0;
+}
+.brgr.show span:last-child{
+    transform: rotate(-45deg)
+    translateX(35%);
+}
+@keyframes slidel {
+    from{
+        translate: -100%;
+    }to{
+        translate: 0;
+    }
+}
+@keyframes slider {
+    from{
+        translate: 100%;
+    }to{
+        translate: 0;
+    }
+}
+.hero-text{
+    .mntxt, p, .btns{
+        animation: slidel 1300ms ease-in-out both;
+   }
+    p{
+        animation-delay:300ms ;    
+        }
+    .btns{
+        animation-delay: 600ms;
+    }
+}
+.hero-img{
+    animation: slider 1300ms ease-in-out both ;
+}
+.hdn.show, .title.show, .cta-sect h2.show, 
+.cta-sect p.show, .cta-sect .fcta.show, 
+.dsh-txt p.show, .prc.show, .tgl.show{
+     opacity: 1;
+    transform: translateX(0);
+    filter: none;
+}
+#prvw .title.show, #ftrs .title.show, 
+.cta-sect p.show, .prc.show:nth-child(2){
+    transition-delay: 200ms;
+}
+.dsh-txt p.show, .cta-sect .fcta.show, .prc.show:last-child{
+    transition-delay: 400ms;
+}
+.prvw.show, .ftrs.show, .faq-div.show{
+    opacity: 1;
+    transform: translateY(0);
+    filter: none;
+}
+.ftrs.show:nth-child(2){
+    transition-delay: 100ms;
+}
+.ftrs.show:nth-child(3){
+    transition-delay: 200ms;
+}
+.ftrs.show:nth-child(4){
+    transition-delay: 300ms;
+}
+.ftrs.show:nth-child(5){
+    transition-delay: 400ms;
+}
+.ftrs.show:last-child{
+    transition-delay: 500ms;
+}
